@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Employee leave and shift roster management dashboard">
+  <title>Workforce - Leave &amp; Shift Management</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+      <a class="brand" href="#" aria-label="Workforce home">
+        <span class="brand-mark">W</span>
+        <span>workforce<small>PEOPLE OPERATIONS</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="side-nav" id="side-nav" aria-label="Main navigation"></nav>
+      <div class="sidebar-footer">
+        <div class="help-card"><span class="help-icon">?</span><strong>Need a hand?</strong><p>Check the project guide for demo tips.</p></div>
+        <div class="sidebar-note">LEAVE &amp; ROSTER SYSTEM <span>v1.0 · Demo</span></div>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu icon-button" id="mobile-menu" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">☰</button>
+        <div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="page-title">Overview</strong></div>
+        <div class="top-actions">
+          <button class="icon-button notification-button" id="notification-button" type="button" aria-label="Notifications" title="Notifications" aria-controls="notification-panel" aria-expanded="false">
+            🔔<span class="notification-count" id="notification-count" hidden></span>
+          </button>
+          <div class="notification-panel" id="notification-panel" aria-live="polite" hidden></div>
+          <span class="top-divider"></span>
+          <div class="profile-chip">
+            <div class="avatar" id="top-avatar">JD</div>
+            <div class="profile-copy"><strong id="top-name">Loading...</strong><span id="top-role">...</span></div>
+          </div>
+          <button class="logout-button" id="logout-button" type="button" title="Sign out" aria-label="Sign out"><span class="logout-icon" aria-hidden="true">↪</span><span class="logout-label">Sign out</span></button>
+        </div>
+      </header>
+      <main class="content" id="app-view" tabindex="-1"></main>
+      <footer class="page-footer">Workforce People Operations <span>·</span> Internal demo workspace</footer>
+    </div>
+  </div>
+  <button class="sidebar-backdrop" id="sidebar-backdrop" type="button" aria-label="Close navigation" hidden></button>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/employees.js"></script>
+  <script src="js/shifts.js"></script>
+  <script src="js/leave.js"></script>
+  <script src="js/reports.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+const express = require('express');
+
+const router = express.Router();
+
+// Add shift schedule and assignment endpoints here.
+
+module.exports = router;

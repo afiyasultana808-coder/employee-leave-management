@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to the Employee Leave and Shift Roster Management System">
+  <title>Sign in - Workforce</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body class="login-page">
+  <main class="login-layout">
+    <section class="login-visual">
+      <a class="brand login-brand" href="login.html"><span class="brand-mark">W</span><span>workforce<small>PEOPLE OPERATIONS</small></span></a>
+      <div class="visual-copy">
+        <span class="eyebrow">PEOPLE FIRST. WORK, BETTER.</span>
+        <h1>A calmer way to manage your workforce.</h1>
+        <p>One clear view of your people, leave and shift coverage — so your team can focus on what matters.</p>
+        <div class="visual-stat"><span class="stat-check">✓</span><span><strong>Everything in sync</strong><small>People, schedules and time off in one place.</small></span></div>
+      </div>
+      <div class="visual-decoration decoration-one"></div><div class="visual-decoration decoration-two"></div>
+      <div class="login-visual-foot">A simple workforce management demo</div>
+    </section>
+    <section class="login-panel">
+      <div class="login-form-wrap">
+        <div class="mobile-login-brand"><span class="brand-mark">W</span><strong>workforce</strong></div>
+        <span class="eyebrow">WELCOME BACK</span>
+        <h2>Sign in to your account</h2>
+        <p class="login-subtitle">Enter your details to access your workspace.</p>
+        <div id="login-error" class="login-message" role="alert" aria-live="assertive" hidden></div>
+        <form id="login-form" novalidate>
+          <label for="login-role">I am signing in as</label>
+          <select id="login-role" name="role" required>
+            <option value="manager">Manager</option>
+            <option value="employee">Employee</option>
+          </select>
+          <label for="login-identity">Email or username</label>
+          <input id="login-identity" name="identity" type="text" autocomplete="username" placeholder="name@company.com" required>
+          <label for="login-password">Password</label>
+          <div class="password-field"><input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required><button type="button" class="show-password" id="toggle-password" aria-label="Show password" aria-controls="login-password" aria-pressed="false">Show</button></div>
+          <div class="login-forgot-row"><button type="button" class="forgot-link" id="forgot-password">Forgot password?</button></div>
+          <button class="button button-primary login-submit" type="submit">Sign in <span>→</span></button>
+        </form>
+        <section class="login-demo-credentials" aria-labelledby="demo-credentials-title">
+          <div class="demo-credentials-heading">
+            <div><strong id="demo-credentials-title">Demo credentials</strong><small>For this project demonstration only.</small></div>
+            <a href="README.md" target="_blank" rel="noopener">Project guide</a>
+          </div>
+          <div class="demo-credential-row">
+            <strong>Manager</strong>
+            <span><small>Username</small><code>manager</code></span>
+            <span><small>Password</small><code>Manager123</code></span>
+          </div>
+          <div class="demo-credential-row">
+            <strong>Employee</strong>
+            <span><small>Username</small><code>employee</code></span>
+            <span><small>Password</small><code>Employee123</code></span>
+          </div>
+        </section>
+        <p class="login-privacy">Demo account and roster data are stored locally in this browser.</p>
+      </div>
+      <footer class="login-footer">© 2026 Workforce · Employee Leave &amp; Shift Roster</footer>
+    </section>
+  </main>
+  <script src="js/auth.js"></script>
+</body>
+</html>
